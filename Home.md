@@ -7,3 +7,8 @@ Here you can find all necessary information to implement the following Trusted S
 3. Display Customer Reviews
 4. Display Product Reviews
 5. Integration of Buyer Protection after Checkout
+
+#### Testing data
+For testing and certification purposes the following TS-ID can be used:
+
+    X330A2E7D449E31E467D2F53A55DDD070
